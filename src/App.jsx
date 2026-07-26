@@ -14,7 +14,7 @@ import UseCases from './components/UseCases';
 import Footer, { CTA } from './components/Footer';
 
 gsap.registerPlugin(ScrollTrigger);
-let test = 'abc';
+let test = 'abcd';
 function ScrollProgress() {
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, { stiffness: 120, damping: 26, mass: 0.4 });
